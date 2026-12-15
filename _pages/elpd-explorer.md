@@ -146,9 +146,9 @@ literature, and the canonical references are worth reading directly:
 - Gelman, Hwang &amp; Vehtari (2014), *Understanding predictive information criteria for Bayesian
   models*, [arXiv:1307.5928](https://arxiv.org/abs/1307.5928) — how ELPD relates to AIC, DIC, WAIC.
 
-For the cosmology side, see my [research on robust inference]({{ site.baseurl }}/research/methods/),
+For the cosmology side, see my [research on Bayesian model selection and ML inference]({{ site.baseurl }}/research/inference/),
 and the DESI DR2 BAO cosmology results for the $w_0w_a$CDM preference itself.
 
-*Questions, or spotted something wrong? [Get in touch](mailto:tanveer.karim@utoronto.ca).*
+*Questions, or spotted something wrong? [Get in touch]({{ site.baseurl }}/contact/).*
 
 </div>

@@ -1,0 +1,13 @@
+{% include base_path %}
+<ul class="pub-list">
+{% for pub in include.items %}
+<li class="pub-item">
+<p class="pub-item__title">{% if pub.url %}<a href="{{ pub.url }}" target="_blank" rel="noopener">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}{% if pub.status %}<span class="badge badge--neutral">{{ pub.status }}</span>{% endif %}</p>
+<p class="pub-item__authors">{{ pub.authors }}</p>
+<p class="pub-item__meta">
+<span>{{ pub.venue }} ({{ pub.year }})</span>
+{% if pub.links %}{% for l in pub.links %}{% if l.internal %}<a class="pub-pill" href="{{ base_path }}{{ l.url }}">{{ l.label }}</a>{% else %}<a class="pub-pill" href="{{ l.url }}" target="_blank" rel="noopener">{{ l.label }}</a>{% endif %}{% endfor %}{% endif %}
+</p>
+</li>
+{% endfor %}
+</ul>

@@ -25,29 +25,20 @@ layout: default
            alt="{{ site.author.name }}">
     </section>
 
-    <!-- ==================== RESEARCH AT A GLANCE ==================== -->
-    <section class="home-section" id="research">
+    <!-- ========================= SHORT BIO ========================== -->
+    <section class="home-section" id="about">
       <div class="home-section__head">
-        <h2 class="home-section__title">Research at a glance</h2>
-        <a class="home-section__link" href="{{ base_path }}/research/">All research &rarr;</a>
+        <h2 class="home-section__title">About</h2>
       </div>
-      <div class="home-research">
-        {% assign cards = site.research | sort: "order_number" %}
-        {% for post in cards %}
-          {% assign img = post.card_image | default: post.header.og_image %}
-          <a class="rcard rcard__link" href="{{ base_path }}{{ post.url }}">
-            {% if img %}
-            <div class="rcard__media">
-              <img src="{{ img | prepend: '/images/' | prepend: base_path }}" alt="{{ post.title }}">
-            </div>
-            {% endif %}
-            <div class="rcard__body">
-              <h3 class="rcard__title">{{ post.title }}</h3>
-              {% if post.blurb %}<p class="rcard__blurb">{{ post.blurb }}</p>{% endif %}
-              <span class="rcard__more">Read more &rarr;</span>
-            </div>
-          </a>
-        {% endfor %}
+      <div class="home-about">
+        {{ content }}
+        <div class="home-contact">
+          <a class="contact-pill" href="{{ base_path }}/contact/"><i class="fas fa-envelope" aria-hidden="true"></i> Contact</a>
+          {% if site.author.googlescholar %}<a class="contact-pill" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>{% endif %}
+          {% if site.author.orcid %}<a class="contact-pill" href="{{ site.author.orcid }}" target="_blank" rel="noopener"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>{% endif %}
+          {% if site.author.github %}<a class="contact-pill" href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
+          {% if site.author.linkedin %}<a class="contact-pill" href="https://www.linkedin.com/in/{{ site.author.linkedin }}" target="_blank" rel="noopener"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>{% endif %}
+        </div>
       </div>
     </section>
 
@@ -65,6 +56,47 @@ layout: default
     </section>
     {% endif %}
 
+    <!-- ==================== RESEARCH AT A GLANCE ==================== -->
+    <section class="home-section" id="research">
+      <div class="home-section__head">
+        <h2 class="home-section__title">Research</h2>
+        <a class="home-section__link" href="{{ base_path }}/research/">All projects &rarr;</a>
+      </div>
+      <div class="home-research home-research--3">
+        {% assign cards = site.research | where: "category", "current" | sort: "order_number" %}
+        {% for post in cards %}
+          {% assign img = post.card_image | default: post.header.og_image %}
+          <a class="rcard rcard__link" href="{{ base_path }}{{ post.url }}">
+            {% if img %}
+            <div class="rcard__media{% if post.card_fit == 'contain' %} rcard__media--contain{% endif %}">
+              <img src="{{ img | prepend: '/images/' | prepend: base_path }}" alt="{{ post.title }}">
+            </div>
+            {% endif %}
+            <div class="rcard__body">
+              {% if post.status_label %}<p class="rcard__eyebrow">{{ post.status_label }}</p>{% endif %}
+              <h3 class="rcard__title">{{ post.title }}</h3>
+              {% if post.blurb %}<p class="rcard__blurb">{{ post.blurb }}</p>{% endif %}
+              <span class="rcard__more">Read more &rarr;</span>
+            </div>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED INTERACTIVE ==================== -->
+    {% if page.featured_callout %}
+    <section class="home-section" id="interactive">
+      <a class="callout-card" href="{{ base_path }}{{ page.featured_callout.url }}">
+        <div>
+          <p class="callout-card__eyebrow">{{ page.featured_callout.eyebrow }}</p>
+          <h3 class="callout-card__title">{{ page.featured_callout.title }}</h3>
+          <p class="callout-card__desc">{{ page.featured_callout.description }}</p>
+        </div>
+        <span class="callout-card__cta">{{ page.featured_callout.cta }} &rarr;</span>
+      </a>
+    </section>
+    {% endif %}
+
     <!-- ==================== SELECTED PUBLICATIONS =================== -->
     {% if page.selected_publications %}
     <section class="home-section" id="selected">
@@ -77,7 +109,7 @@ layout: default
         <li>
           <span class="yr">{{ p.year }}</span>
           <span class="ttl">
-            {% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
+            {% if p.url %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}
             {% if p.venue %}<span class="venue">{{ p.venue }}</span>{% endif %}
           </span>
         </li>
@@ -85,23 +117,6 @@ layout: default
       </ul>
     </section>
     {% endif %}
-
-    <!-- =========================== ABOUT =========================== -->
-    <section class="home-section" id="about">
-      <div class="home-section__head">
-        <h2 class="home-section__title">About</h2>
-      </div>
-      <div class="home-about">
-        {{ content }}
-        <div class="home-contact">
-          {% if page.email %}<a href="mailto:{{ page.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>{% endif %}
-          {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a>{% endif %}
-          {% if site.author.orcid %}<a href="{{ site.author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i> ORCID</a>{% endif %}
-          {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
-          {% if site.author.linkedin %}<a href="https://www.linkedin.com/in/{{ site.author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i> LinkedIn</a>{% endif %}
-        </div>
-      </div>
-    </section>
 
   </div>
 </div>

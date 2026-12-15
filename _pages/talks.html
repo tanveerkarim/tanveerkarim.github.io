@@ -1,16 +1,40 @@
 ---
 layout: archive
 title: "Talks"
+subtitle: "Invited seminars, colloquia, workshops, and public engagement talks."
 permalink: /talks/
-author_profile: true
+author_profile: false
 ---
 
-{% if site.talkmap_link == true %}
+<div class="profile-bar">
+  <a class="pub-pill" href="#science-talks">Science Talks ({{ site.data.talks.science | size }})</a>
+  <a class="pub-pill" href="#public-engagement">Public Engagement ({{ site.data.talks.outreach | size }})</a>
+</div>
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+<h2 id="science-talks">Science Talks</h2>
 
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+<ul class="talk-list">
+{% for t in site.data.talks.science %}
+  <li class="talk-item">
+    <span class="talk-date">{{ t.date }}</span>
+    <div class="talk-body">
+      <p class="talk-title">{{ t.title }}{% if t.invited %}<span class="badge badge--accent">Invited</span>{% endif %}</p>
+      <p class="talk-venue">{{ t.venue }}{% if t.location %} &middot; {{ t.location }}{% endif %}</p>
+    </div>
+  </li>
 {% endfor %}
+</ul>
+
+<h2 id="public-engagement">Invited Public Engagement Talks</h2>
+
+<ul class="talk-list">
+{% for t in site.data.talks.outreach %}
+  <li class="talk-item">
+    <span class="talk-date">{{ t.date }}</span>
+    <div class="talk-body">
+      <p class="talk-title">{{ t.title }}<span class="badge badge--accent">Invited</span></p>
+      <p class="talk-venue">{{ t.venue }}{% if t.location %} &middot; {{ t.location }}{% endif %}</p>
+    </div>
+  </li>
+{% endfor %}
+</ul>

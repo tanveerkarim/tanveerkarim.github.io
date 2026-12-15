@@ -1,0 +1,147 @@
+# Talks — synced with December 2026 CV
+
+science:
+  - date: "Oct 2026"
+    title: "Model Predictive Scoring Shows Specific BAO Observations Drive w₀wₐ Tension"
+    venue: "KIPAC Seminar, Stanford University"
+    location: "Stanford, CA, USA"
+    invited: true
+
+  - date: "Oct 2026"
+    title: "Dust-Shrouded Cosmology Surveys: Impact of Milky Way Extinction on Galaxy Clustering and SNIa Cosmology"
+    venue: "ObsCos Seminar, California Institute of Technology"
+    location: "Pasadena, CA, USA"
+    invited: true
+
+  - date: "Oct 2026"
+    title: "Model Predictive Scoring Shows Specific BAO Observations Drive w₀wₐ Tension"
+    venue: "Dark Sector Seminar, Jet Propulsion Laboratory"
+    location: "Pasadena, CA, USA"
+    invited: true
+
+  - date: "Sept 2026"
+    title: "Model Predictive Scoring Shows Specific BAO Observations (not SNIa) Drive w₀wₐ Tension"
+    venue: "Cosmology Seminar, University of Texas at Austin"
+    location: "Austin, TX, USA"
+    invited: true
+
+  - date: "Aug 2026"
+    title: "Which DESI DR2 Measurements Decide Between ΛCDM and Evolving Dark Energy?"
+    venue: "Dunlap Institute Lunch Seminar (TASTY), University of Toronto"
+    location: "Toronto, Canada"
+    invited: true
+
+  - date: "Aug 2026"
+    title: "How Robust Is Small-Scale Cosmology to Emission-Line Galaxy Physics?"
+    venue: "New Frontiers in Cosmology"
+    location: "A Coruña, Spain"
+    invited: false
+
+  - date: "July 2026"
+    title: "Isolating Dark Energy: How to Measure the Universe When Galaxies Get in the Way"
+    venue: "75th Lindau Nobel Laureate Meetings"
+    location: "Lindau, Germany"
+    invited: true
+
+  - date: "Dec 2025"
+    title: "Designing Emission-Line Galaxy Lightcone Mocks for CMB Lensing Cross-Correlation"
+    venue: "DESI Collaboration Meeting"
+    location: "AZ, USA"
+    invited: false
+
+  - date: "Nov 2025"
+    title: "Constraining Cosmology and Galaxy Physics using Emission-Line Galaxies and CMB Secondary Anisotropies"
+    venue: "Theoretical Astronomy and Cosmology Seminar, University of Arizona"
+    location: "Tucson, AZ, USA"
+    invited: true
+
+  - date: "Oct 2025"
+    title: "From Star-Forming Galaxies to the Cosmos: A Unified Vision for Wide-Field Surveys"
+    venue: "Department of Physics Colloquium, Illinois State University"
+    location: "Normal, IL, USA"
+    invited: true
+
+  - date: "Sept 2025"
+    title: "Constraining Cosmology and Galaxy Physics using Emission-Line Galaxies and CMB Secondary Anisotropies"
+    venue: "Astronomy–Particle Physics–Experimental Physics–Cosmology Seminar, Kavli IPMU, University of Tokyo"
+    location: "Kashiwa, Japan"
+    invited: true
+
+  - date: "Sept 2025"
+    title: "Survey Systematics for Galaxy-CMB Cross-Correlation Analysis"
+    venue: "Beyond-2-Point Statistics Meet Survey Systematics, Kavli IPMU, University of Tokyo"
+    location: "Kashiwa, Japan"
+    invited: true
+
+  - date: "Aug 2025"
+    title: "Unlocking Galaxy History with Cosmic Infrared Background: A First Look at DESI ELG × Planck CIB"
+    venue: "Dunlap Institute Lunch Seminar (TASTY), University of Toronto"
+    location: "Toronto, Canada"
+    invited: true
+
+  - date: "Feb 2025"
+    title: "Observational Considerations for Emission-Line Galaxies"
+    venue: "ELG Modeling and Mock Challenge Workshop, DIPC"
+    location: "Donostia, Spain"
+    invited: true
+
+  - date: "Jan 2025"
+    title: "Unraveling the Distant Universe with Wide-Field Surveys of Star-Forming Galaxies"
+    venue: "Astronomy Colloquium, Independent University, Bangladesh"
+    location: "Dhaka, Bangladesh"
+    invited: true
+
+  - date: "Fall 2024"
+    title: "Measuring the Growth of Structure with Emission-Line Galaxies from the DESI Legacy Imaging Surveys and Planck CMB Lensing"
+    venue: "Center for Computational Astrophysics Data Science × Cosmology Seminar"
+    location: "New York, NY, USA"
+    invited: true
+
+  - date: "Fall 2024"
+    title: "Large-Scale Structures at z ≥ 1: Opportunities with Tomography and Cross-Correlations"
+    venue: "University of Waterloo AstroSeminar"
+    location: "Waterloo, ON, Canada"
+    invited: true
+
+  - date: "Summer 2024"
+    title: "Observational Considerations in Spectroscopic Surveys"
+    venue: "ML for Fundamental Physics, Aspen Center for Physics"
+    location: "Aspen, CO, USA"
+    invited: true
+
+  - date: "Spring 2024"
+    title: "Imaging Systematics Estimator is Biased in Power Spectrum"
+    venue: "Dark Energy Science Collaboration Seminar"
+    location: "Remote"
+    invited: false
+
+  - date: "Spring 2024"
+    title: "Illuminating the Dark Universe"
+    venue: "National Academy of Sciences Kavli Frontiers of Science Symposium (Plenary)"
+    location: "CA, USA"
+    invited: true
+
+  - date: "Fall 2023"
+    title: "Constraining Cosmology with Emission-Line Galaxies"
+    venue: "Yale Cosmology Seminar"
+    location: "New Haven, CT, USA"
+    invited: true
+
+outreach:
+  - date: "Spring 2025"
+    title: "Unraveling the Mystery of Dark Energy with 5000 Eyes"
+    venue: "Toronto Astronomy on Tap"
+    location: "Toronto, Canada"
+    invited: true
+
+  - date: "Summer 2023"
+    title: "Measuring the Growth of the Universe with Multiple Datasets"
+    venue: "Maria Mitchell Association"
+    location: "Nantucket, MA, USA"
+    invited: true
+
+  - date: "Summer 2022"
+    title: "Model Minority Myth and Its Impact on Policymaking: A Case Study on Asian-Americans"
+    venue: "European Astronomical Society Early Career Astronomers Session"
+    location: "Valencia, Spain"
+    invited: true

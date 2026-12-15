@@ -1,0 +1,446 @@
+# Publications — synced with December 2026 CV, arXiv, and INSPIRE-HEP (Tanveer.Karim.1)
+
+in_prep:
+  - title: "DESI DR2: Robustness of Effective Field Theory Against Emission-Line Galaxies Halo Connection Choices"
+    authors: "<strong>Karim, T.</strong>, Krolewski, A. &amp; DESI Collaboration"
+    year: 2026
+    venue: "In preparation for <em>PRD</em>"
+    status: "In Prep"
+
+  - title: "Impact of Inter-Galactic Medium Absorption Model Misspecification on Lyman-Break Galaxies Cosmology"
+    authors: "<strong>Karim, T.</strong>, Kraskov, I., Beltz-Mohrmann, G., Mitra, K., Gill, H., Hearin, A. &amp; Hložek, R."
+    year: 2026
+    venue: "In preparation for <em>ApJ</em>"
+    status: "In Prep"
+
+first_author:
+  - title: "The Dusty Selection Function: How Reddening-Map Errors Bias Stage-IV Cosmology"
+    authors: "<strong>Karim, T.</strong> &amp; Maniyar, A."
+    year: 2026
+    venue: "Submitted to <em>JCAP</em>"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.38370"
+    links:
+      - label: "arXiv:2611.38370"
+        url: "https://arxiv.org/abs/2611.38370"
+
+  - title: "Model Predictive Scoring Shows Specific BAO Observations (not SNIa) Drive w₀wₐ Tension"
+    authors: "<strong>Karim, T.</strong>, Speagle, J. S. &amp; Hložek, R."
+    year: 2026
+    venue: "Submitted to <em>ApJL</em>"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2609.04334"
+    links:
+      - label: "arXiv:2609.04334"
+        url: "https://arxiv.org/abs/2609.04334"
+      - label: "Interactive explorer"
+        url: "/teaching/elpd/"
+        internal: true
+
+  - title: "Measuring σ₈ using DESI Legacy Imaging Surveys Emission-Line Galaxies and Planck CMB Lensing and the Impact of Dust on Parameter Inference"
+    authors: "<strong>Karim, T.</strong>, Rezaie, M., Singh, S., Eisenstein, D. et al."
+    year: 2025
+    venue: "<em>JCAP</em>, 02, 045"
+    url: "https://arxiv.org/abs/2408.15909"
+    links:
+      - label: "arXiv:2408.15909"
+        url: "https://arxiv.org/abs/2408.15909"
+
+  - title: "On the Impact of Observational Systematics on Cosmological Parameter Inference"
+    authors: "<strong>Karim, T.</strong>, Rezaie, M., Singh, S. &amp; Eisenstein, D."
+    year: 2023
+    venue: "<em>MNRAS</em>, 525, 311&ndash;324"
+    url: "https://arxiv.org/abs/2305.11956"
+    links:
+      - label: "arXiv:2305.11956"
+        url: "https://arxiv.org/abs/2305.11956"
+
+  - title: "Validation of Emission-Line Galaxies Target Selection Algorithms for the Dark Energy Spectroscopic Survey Using the MMT Binospec"
+    authors: "<strong>Karim, T.</strong>, Lee, J., Eisenstein, D., Burtin, E. et al."
+    year: 2020
+    venue: "<em>MNRAS</em>, 497, 4587"
+    url: "https://arxiv.org/abs/2007.14484"
+    links:
+      - label: "arXiv:2007.14484"
+        url: "https://arxiv.org/abs/2007.14484"
+
+  - title: "Probing the Southern Fermi Bubble in Ultraviolet Absorption Using Distant AGNs"
+    authors: "<strong>Karim, T.</strong>, Fox, A., Jenkins, E. B., Bordoloi, R. et al."
+    year: 2018
+    venue: "<em>ApJ</em>, 860, 2, 98"
+    url: "https://arxiv.org/abs/1804.10617"
+    links:
+      - label: "arXiv:1804.10617"
+        url: "https://arxiv.org/abs/1804.10617"
+
+  - title: "Revised Geometric Estimates of the North Galactic Pole and the Sun’s Height Above the Galactic Midplane"
+    authors: "<strong>Karim, T.</strong> &amp; Mamajek, E."
+    year: 2017
+    venue: "<em>MNRAS</em>, 465, 472"
+    url: "https://arxiv.org/abs/1610.08125"
+    links:
+      - label: "arXiv:1610.08125"
+        url: "https://arxiv.org/abs/1610.08125"
+
+  - title: "The Rotation Period Distributions of 4–10 Myr T Tauri Stars in Orion OB1: New Constraints on Pre-main-sequence Angular Momentum Evolution"
+    authors: "<strong>Karim, T.</strong>, Stassun, K. G., Briceño, C., Vivas, A. K. et al."
+    year: 2016
+    venue: "<em>AJ</em>, 152, 198"
+    url: "https://arxiv.org/abs/1605.04333"
+    links:
+      - label: "arXiv:1605.04333"
+        url: "https://arxiv.org/abs/1605.04333"
+
+coauthored_major:
+  - title: "Impact of Milky Way Extinction Maps on Type Ia Supernova Training, Fitting, and Cosmology"
+    authors: "Elliott, M., Brout, D., Purohit, R., <strong>Karim, T.</strong> et al."
+    year: 2026
+    venue: "Submitted to Collaboration-Wide Review"
+    status: "In Review"
+
+  - title: "Data-Driven Stellar Spectral Modelling with GSPICE"
+    authors: "Finkbeiner, D. P., Speagle, J. S. &amp; <strong>Karim, T.</strong>"
+    year: 2025
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2511.16754"
+    links:
+      - label: "arXiv:2511.16754"
+        url: "https://arxiv.org/abs/2511.16754"
+      - label: "GSPICE"
+        url: "https://joshspeagle.com/GSPICE/"
+
+  - title: "Target Selection and Validation of DESI Emission Line Galaxies"
+    authors: "Raichoor, A., Moustakas, J., Newman, J. A., <strong>Karim, T.</strong> et al."
+    year: 2023
+    venue: "<em>AJ</em>, 165, 3, 126"
+    url: "https://arxiv.org/abs/2208.08513"
+    links:
+      - label: "arXiv:2208.08513"
+        url: "https://arxiv.org/abs/2208.08513"
+
+  - title: "Diverse metallicities of Fermi bubble clouds indicate dual origins in the disk and halo"
+    authors: "Ashley, T., Fox, A. J., Cashman, F. H. et al. (including <strong>Karim, T.</strong>)"
+    year: 2022
+    venue: "<em>Nature Astronomy</em>, 6, 968&ndash;975"
+    url: "https://www.nature.com/articles/s41550-022-01720-0"
+    links:
+      - label: "Nature Astronomy"
+        url: "https://www.nature.com/articles/s41550-022-01720-0"
+      - label: "arXiv:2207.08838"
+        url: "https://arxiv.org/abs/2207.08838"
+
+  - title: "Preliminary Target Selection for the DESI Emission Line Galaxy (ELG) Sample"
+    authors: "Raichoor, A., Eisenstein, D., <strong>Karim, T.</strong> et al."
+    year: 2020
+    venue: "<em>RNAAS</em>, 4, 10, 180"
+    url: "https://arxiv.org/abs/2010.11281"
+    links:
+      - label: "arXiv:2010.11281"
+        url: "https://arxiv.org/abs/2010.11281"
+
+  - title: "Mapping Outflowing Gas in the Fermi Bubbles: A UV Absorption Survey of the Galactic Nuclear Wind"
+    authors: "Ashley, T., Fox, A. J., Jenkins, E. B. et al. (including <strong>Karim, T.</strong>)"
+    year: 2020
+    venue: "<em>ApJ</em>, 898, 2, 128"
+    url: "https://arxiv.org/abs/2006.13254"
+    links:
+      - label: "arXiv:2006.13254"
+        url: "https://arxiv.org/abs/2006.13254"
+
+coauthored_builder:
+  - title: "ODIN: Stellar Populations in Lyman-α Emitters — A Composite Study across Environments and Redshifts"
+    authors: "Puvvada, E., Gao, Z., Lee, K.-S. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2612.04111"
+    links:
+      - label: "arXiv:2612.04111"
+        url: "https://arxiv.org/abs/2612.04111"
+
+  - title: "fiberassign: Assigning Fibers to Targets for the Dark Energy Spectroscopic Instrument"
+    authors: "Green, D., Kisner, T., Lang, D. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2612.02826"
+    links:
+      - label: "arXiv:2612.02826"
+        url: "https://arxiv.org/abs/2612.02826"
+
+  - title: "Employing realistic baryonic feedback and adding cross-boundary pairs for primordial non-Gaussianity measurements using kinematic Sunyaev-Zel’dovich tomography with DESI DR2 and ACT DR6"
+    authors: "Chen, X., Chaussidon, E., Hotinli, S. C. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2612.02595"
+    links:
+      - label: "arXiv:2612.02595"
+        url: "https://arxiv.org/abs/2612.02595"
+
+  - title: "A Knuckle in the Finger of God: Possible Signature of Cool Circumgalactic Outflows around DESI LRGs"
+    authors: "Gu, Y., Zu, Y., Aguilar, J. N. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.38296"
+    links:
+      - label: "arXiv:2611.38296"
+        url: "https://arxiv.org/abs/2611.38296"
+
+  - title: "Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis"
+    authors: "Fisher, A. V., Lange, J. U., Blake, C. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.38207"
+    links:
+      - label: "arXiv:2611.38207"
+        url: "https://arxiv.org/abs/2611.38207"
+
+  - title: "FastSpecFit: Spectrophotometric Modeling of 38 Million Extragalactic Targets from the Dark Energy Spectroscopic Instrument Second Data Release"
+    authors: "Moustakas, J., Buhler, J., Scholte, D. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.22914"
+    links:
+      - label: "arXiv:2611.22914"
+        url: "https://arxiv.org/abs/2611.22914"
+
+  - title: "Variations in the Extinction Curve at High Galactic Latitudes as seen by the Dark Energy Spectroscopic Instrument"
+    authors: "Singh, S. P., Schlafly, E. F., Zhou, R. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.14639"
+    links:
+      - label: "arXiv:2611.14639"
+        url: "https://arxiv.org/abs/2611.14639"
+
+  - title: "Constraining the Milky Way Mass profile with data driven distribution function using DESI DR2 halo stars"
+    authors: "Zhou, Y., Han, J., Wang, W. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.05520"
+    links:
+      - label: "arXiv:2611.05520"
+        url: "https://arxiv.org/abs/2611.05520"
+
+  - title: "The scale of homogeneity in DESI Data Release 1"
+    authors: "Howlett, C., Giani, L., O’Brien, E. G. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2610.38083"
+    links:
+      - label: "arXiv:2610.38083"
+        url: "https://arxiv.org/abs/2610.38083"
+
+  - title: "Probing Baryons with the Kinematic Sunyaev-Zel’dovich Effect and Machine Learning Derived Peculiar Velocities using DESI DR2 and ACT DR6"
+    authors: "Gong, Y., Bean, R., Gallardo, P. A., Hadzhiyska, B. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2609.36355"
+    links:
+      - label: "arXiv:2609.36355"
+        url: "https://arxiv.org/abs/2609.36355"
+
+  - title: "Model-Independent Measurement of Baryon Gas Fractions through Galaxy-Galaxy Lensing and the Kinematic Sunyaev-Zel’dovich Effect"
+    authors: "Liu, R. H., Seljak, U., Ferraro, S., Hadzhiyska, B. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2609.22466"
+    links:
+      - label: "arXiv:2609.22466"
+        url: "https://arxiv.org/abs/2609.22466"
+
+  - title: "Intrinsic Tidal Shear at the Largest Scales: Galaxy Multiplet Alignment in DESI DR2"
+    authors: "Lamman, C., Aguilar, J., Ahlen, S. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2609.21839"
+    links:
+      - label: "arXiv:2609.21839"
+        url: "https://arxiv.org/abs/2609.21839"
+
+  - title: "A Finely-Binned Measurement of the Connected Even-Parity Galaxy 4-Point Correlation Function of DESI Year 1 Luminous Red Galaxies"
+    authors: "Ortolá Leonard, W., Krolewski, A., Slepian, Z., Greco, A. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2609.09340"
+    links:
+      - label: "arXiv:2609.09340"
+        url: "https://arxiv.org/abs/2609.09340"
+
+  - title: "Optical Depths from the Thermal Sunyaev-Zel’dovich Effect with ACT DR6 and DESI DR1 Spectroscopic Galaxies and Optically-Selected Clusters"
+    authors: "Moore, J. E., Popik, C., Gong, Y. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "<em>PRD</em>, 114, 103513"
+    url: "https://arxiv.org/abs/2609.08939"
+    links:
+      - label: "arXiv:2609.08939"
+        url: "https://arxiv.org/abs/2609.08939"
+
+  - title: "Spatially-Resolved Spectra of Diffuse Galactic Light using 10.8 M DESI Sky Fibers"
+    authors: "Saydjari, A. K., Draine, B. T., Brandt, T. D. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2608.28740"
+    links:
+      - label: "arXiv:2608.28740"
+        url: "https://arxiv.org/abs/2608.28740"
+
+  - title: "A Unified tracer analysis of DESI DR2 baryon acoustic oscillations"
+    authors: "Sanders, N., Seo, H., Rashkovetskyi, M. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "<em>PRD</em>, 114, 123528"
+    url: "https://arxiv.org/abs/2608.27830"
+    links:
+      - label: "arXiv:2608.27830"
+        url: "https://arxiv.org/abs/2608.27830"
+
+  - title: "Lyman Break Galaxy selection and redshift measurement with supervised contrastive learning"
+    authors: "Choppin de Janvry, J., Yèche, C., Dey, A. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2608.10080"
+    links:
+      - label: "arXiv:2608.10080"
+        url: "https://arxiv.org/abs/2608.10080"
+
+  - title: "CoLoRe-2LPT: Lyman-α mock catalogues for the validation of DESI cosmological analyses"
+    authors: "Ruiz-Herrera Bernal, M. F., Avila, S., Font-Ribera, A., Herrera-Alcantar, H. K. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2607.27412"
+    links:
+      - label: "arXiv:2607.27412"
+        url: "https://arxiv.org/abs/2607.27412"
+
+  - title: "Validation of the DESI DR2 Ly-α forest full-shape analysis"
+    authors: "Herbold, M., Cuceu, A., Martini, P. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2607.27411"
+    links:
+      - label: "arXiv:2607.27411"
+        url: "https://arxiv.org/abs/2607.27411"
+
+  - title: "Probing the matter dominated expansion with multi-redshift Lyman-α BAO from DESI DR2"
+    authors: "Herrera-Alcantar, H. K., Guy, J., Gonzalez-Morales, A. X. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "<em>JCAP</em>, 11, 018"
+    url: "https://arxiv.org/abs/2607.19619"
+    links:
+      - label: "arXiv:2607.19619"
+        url: "https://arxiv.org/abs/2607.19619"
+
+  - title: "The PNGUNIT-XL simulations: validating the DESI PNG pipeline with DR2-like catalogues"
+    authors: "Adame, A. G., Rizo-Meneses, J., Rivera-Morales, H. et al. (including <strong>Karim, T.</strong>)"
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+
+  - title: "Quantifying the Impact of LSST u-band Survey Strategy on Photometric Redshift Estimation and the Detection of Lyman-break Galaxies"
+    authors: "Crenshaw, J. F., Leistedt, B., Graham, M. L. et al. (including <strong>Karim, T.</strong>)"
+    year: 2025
+    venue: "<em>ApJS</em>, 281, 2, 54"
+    url: "https://arxiv.org/abs/2503.06016"
+    links:
+      - label: "arXiv:2503.06016"
+        url: "https://arxiv.org/abs/2503.06016"
+
+  - title: "The Target-selection Pipeline for the Dark Energy Spectroscopic Instrument"
+    authors: "Myers, A., Moustakas, J., Bailey, S. et al. (including <strong>Karim, T.</strong>)"
+    year: 2023
+    venue: "<em>AJ</em>, 165, 2, 50"
+    url: "https://arxiv.org/abs/2208.08518"
+    links:
+      - label: "arXiv:2208.08518"
+        url: "https://arxiv.org/abs/2208.08518"
+
+  - title: "NANCY: Next-generation All-sky Near-infrared Community surveY"
+    authors: "Han, J., Dey, A., Price-Whelan, A. et al. (including <strong>Karim, T.</strong>)"
+    year: 2023
+    venue: "Roman Core Community Survey White Paper"
+    url: "https://arxiv.org/abs/2306.11784"
+    links:
+      - label: "arXiv:2306.11784"
+        url: "https://arxiv.org/abs/2306.11784"
+
+collaboration:
+  - title: "DESI DR2 Results III: The Mass of the Milky Way"
+    authors: "DESI Collaboration et al."
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2611.05518"
+    links:
+      - label: "arXiv:2611.05518"
+        url: "https://arxiv.org/abs/2611.05518"
+
+  - title: "DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints"
+    authors: "DESI Collaboration et al."
+    year: 2026
+    venue: "Submitted"
+    status: "Submitted"
+    url: "https://arxiv.org/abs/2607.27410"
+    links:
+      - label: "arXiv:2607.27410"
+        url: "https://arxiv.org/abs/2607.27410"
+
+  - title: "Data Release 1 of the Dark Energy Spectroscopic Instrument"
+    authors: "DESI Collaboration et al."
+    year: 2026
+    venue: "<em>AJ</em>, 171, 285"
+    url: "https://arxiv.org/abs/2503.14745"
+    links:
+      - label: "arXiv:2503.14745"
+        url: "https://arxiv.org/abs/2503.14745"
+
+  - title: "The Construction of Large-scale Structure Catalogs for the Dark Energy Spectroscopic Instrument"
+    authors: "Ross, A. J. et al. (DESI Collaboration, including <strong>Karim, T.</strong>)"
+    year: 2025
+    venue: "<em>JCAP</em>, 01, 125"
+    url: "https://arxiv.org/abs/2405.16593"
+    links:
+      - label: "arXiv:2405.16593"
+        url: "https://arxiv.org/abs/2405.16593"
+
+  - title: "The Early Data Release of the Dark Energy Spectroscopic Instrument"
+    authors: "DESI Collaboration et al."
+    year: 2024
+    venue: "<em>AJ</em>, 168, 58"
+    url: "https://arxiv.org/abs/2306.06308"
+    links:
+      - label: "arXiv:2306.06308"
+        url: "https://arxiv.org/abs/2306.06308"
+
+  - title: "Validation of the Scientific Program for the Dark Energy Spectroscopic Instrument"
+    authors: "DESI Collaboration et al."
+    year: 2024
+    venue: "<em>AJ</em>, 167, 62"
+    url: "https://arxiv.org/abs/2306.06307"
+    links:
+      - label: "arXiv:2306.06307"
+        url: "https://arxiv.org/abs/2306.06307"
+
+  - title: "Overview of the Instrumentation for the Dark Energy Spectroscopic Instrument"
+    authors: "DESI Collaboration et al."
+    year: 2022
+    venue: "<em>AJ</em>, 164, 207"
+    url: "https://arxiv.org/abs/2205.10939"
+    links:
+      - label: "arXiv:2205.10939"
+        url: "https://arxiv.org/abs/2205.10939"

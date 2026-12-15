@@ -1,70 +1,68 @@
 ---
 permalink: /
 title: "Tanveer Karim"
-excerpt: "Observational cosmologist — Dunlap Postdoctoral Fellow at the University of Toronto."
+excerpt: "Observational cosmologist and Dunlap Postdoctoral Fellow at the University of Toronto."
 layout: home
 author_profile: false
 redirect_from:
   - /about/
   - /about.html
 
-eyebrow: "Observational Cosmologist"
-role: 'Dunlap Postdoctoral Fellow at the <span class="accent">University of Toronto</span>'
-tagline: "I map the largest structures in the Universe with next-generation galaxy surveys — and build the statistical and machine-learning methods that turn that data into physics."
-email: "tanveer.karim@utoronto.ca"
+role: 'Dunlap Postdoctoral Fellow &middot; <span class="accent">University of Toronto</span>'
+tagline: "I combine high-redshift galaxy surveys and CMB secondaries with Bayesian and machine-learning inference to deliver unbiased constraints on dark energy, tests of gravity, massive neutrinos and cosmological models. I also work on robust Bayesian model selection and inference under model misspecification."
 
 cta:
-  - label: "Explore research"
+  - label: "Research"
     url: "/research/"
     primary: true
   - label: "Publications"
     url: "/publications/"
   - label: "CV"
     url: "/cv/"
-  - label: "Email"
-    url: "mailto:tanveer.karim@utoronto.ca"
+  - label: "Contact"
+    url: "/contact/"
 
-highlights:
-  - k: "DESI"
-    v: "Builder &middot; co-leads the Photo-z Topical Team"
-  - k: "DESC"
-    v: "Co-leads the Lyman-Break Galaxies Topical Team"
-  - k: "12+"
-    v: "Peer-reviewed publications"
+featured_callout:
+  eyebrow: "Interactive Explainer"
+  title: "Which DESI DR2 measurements drive the case for evolving dark energy?"
+  description: "Explore leave-one-tracer-out predictive scoring (ELPD) across DESI DR2 BAO, CMB, and supernova datasets — withhold individual tracers and watch dark-energy constraints respond."
+  url: "/teaching/elpd/"
+  cta: "Open explorer"
 
 selected_publications:
+  - year: "2026"
+    title: "The Dusty Selection Function: How Reddening-Map Errors Bias Stage-IV Cosmology"
+    venue: "Karim &amp; Maniyar · Submitted to JCAP (arXiv:2611.38370, first author)"
+    url: "https://arxiv.org/abs/2611.38370"
+  - year: "2026"
+    title: "Model Predictive Scoring Shows Specific BAO Observations (not SNIa) Drive w₀wₐ Tension"
+    venue: "Karim, Speagle &amp; Hložek · Submitted to ApJL (arXiv:2609.04334, first author)"
+    url: "https://arxiv.org/abs/2609.04334"
   - year: "2025"
-    title: "Measuring σ₈ using DESI Legacy Imaging ELGs and Planck CMB lensing, and the impact of dust on parameter inference"
-    venue: "Journal of Cosmology and Astroparticle Physics (first author)"
+    title: "Measuring σ₈ using DESI Legacy Imaging Surveys Emission-Line Galaxies and Planck CMB Lensing and the Impact of Dust on Parameter Inference"
+    venue: "Karim et al. · Journal of Cosmology and Astroparticle Physics, 02, 045 (first author)"
     url: "https://arxiv.org/abs/2408.15909"
   - year: "2023"
-    title: "On the impact of the galaxy window function on cosmological parameter estimation"
-    venue: "Monthly Notices of the Royal Astronomical Society (first author)"
+    title: "On the Impact of Observational Systematics on Cosmological Parameter Inference"
+    venue: "Karim, Rezaie, Singh &amp; Eisenstein · Monthly Notices of the Royal Astronomical Society, 525, 311 (first author)"
     url: "https://arxiv.org/abs/2305.11956"
   - year: "2022"
     title: "Diverse metallicities of Fermi bubble clouds indicate dual origins in the disk and halo"
-    venue: "Nature Astronomy"
+    venue: "Ashley, Fox, Cashman, Lockman, Karim et al. · Nature Astronomy, 6, 968"
     url: "https://www.nature.com/articles/s41550-022-01720-0"
-  - year: "2023"
-    title: "Target Selection and Validation of DESI Emission Line Galaxies"
-    venue: "The Astronomical Journal"
-    url: "https://arxiv.org/abs/2208.08513"
 ---
 
-I am an observational cosmologist who uses data from the largest galaxy surveys to test our
-models of the Universe. I am a **builder** of the [Dark Energy Spectroscopic Instrument
-(DESI)](https://www.desi.lbl.gov/) and **co-lead its Photo-z Topical Team**, where I lead
-efforts to cross-correlate galaxy samples with external CMB datasets. I also **co-lead the
-Lyman-Break Galaxies topical team** within the [Dark Energy Science
-Collaboration](https://lsstdesc.org/), constraining cosmology with the $2 < z < 5$ Universe.
+I am an observational cosmologist and a **Dunlap Postdoctoral Fellow** at the
+[University of Toronto](https://www.dunlap.utoronto.ca/), where my work sits at the intersection
+of high-redshift large-scale structure surveys and Bayesian inference. I am a **Builder** of the
+[Dark Energy Spectroscopic Instrument (DESI)](https://www.desi.lbl.gov/) and a Full Member of the
+[Dark Energy Science Collaboration](https://lsstdesc.org/) where I **co-lead the Lyman-Break
+Galaxies Topical Team**. I am also an Associate Member of the [Center for Astronomy, Space Science
+and Astrophysics](https://cassa.bd/) at Independent University, Bangladesh.
 
-I earned my Ph.D. and A.M. from the [Department of Astronomy, Harvard
-University](https://astronomy.fas.harvard.edu/) and my B.S. from the [Department of Physics
-&amp; Astronomy, University of Rochester](https://www.pas.rochester.edu/). I was born and
-raised in Dhaka, Bangladesh before immigrating to New York.
-
-I am increasingly excited about bringing machine learning and AI to cosmology — and about the
-bridge between theory and observation: how do we actually *know* we have learned something new
-about a model from data? Alongside research, I care deeply about mentoring and building a more
-inclusive astronomy. If any of this resonates, [get in
-touch](mailto:tanveer.karim@utoronto.ca).
+Previously, I was an Arts &amp; Science Postdoctoral Fellow at the University of Toronto
+(2023&ndash;2025). I earned my Ph.D. in Astronomy &amp; Astrophysics from
+[Harvard University](https://astronomy.fas.harvard.edu/) and my B.S. in Physics &amp; Astronomy
+from the [University of Rochester](https://www.pas.rochester.edu/). I was born and raised in
+Dhaka, Bangladesh, before moving to the US. I care deeply about mentoring students and building a
+scientific community open for all.
