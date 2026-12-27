@@ -1,0 +1,23 @@
+# Open-source software and research tools
+# Used on both the main page (#software) and the /software/ landing page.
+
+- name: "galCIB"
+  status: "Beta"
+  summary: "A JAX-enabled unified halo-model framework for computing 3D and 2D galaxy–Cosmic Infrared Background (CIB) cross-correlation power spectra, designed to jointly constrain the galaxy–halo connection and cosmic star-formation history."
+  tags:
+    - "JAX"
+    - "Halo Model"
+    - "Galaxy–CIB"
+  docs_url: "https://tanveerkarim.com/galCIB"
+  repo_url: "https://github.com/tanveerkarim/galCIB"
+
+- name: "GSPICE"
+  summary: "GausSian PIxelwise Conditional Estimator — a data-driven multivariate Gaussian framework for detecting survey artifacts, infilling masked pixels, and estimating calibrated per-pixel uncertainties in stellar spectra without theoretical templates (Finkbeiner, Speagle &amp; Karim 2025)."
+  tags:
+    - "Spectral Modeling"
+    - "Outlier Detection"
+    - "Uncertainty Calibration"
+  docs_url: "https://joshspeagle.com/GSPICE/"
+  repo_url: "https://github.com/joshspeagle/GSPICE"
+  paper_url: "https://arxiv.org/abs/2511.16754"
+  paper_label: "arXiv"

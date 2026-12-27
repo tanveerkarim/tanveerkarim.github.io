@@ -658,6 +658,91 @@ button:focus-visible {
   margin-top: 0.25rem;
 }
 
+/* Code and Software cards on homepage */
+.software-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.sw-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.35rem 1.5rem;
+  background: var(--c-surface);
+  border: 1px solid var(--c-border);
+  border-radius: var(--c-radius);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
+}
+
+.sw-card:hover {
+  border-color: var(--c-border-hi);
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.06);
+  transform: translateY(-1px);
+}
+
+.sw-card__main {
+  min-width: 0;
+}
+
+.sw-card__title {
+  font-family: var(--c-serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  color: var(--c-heading);
+  margin: 0 0 0.4rem;
+  line-height: 1.25;
+}
+
+.sw-card__title a {
+  color: var(--c-heading);
+  border-bottom: 0 !important;
+}
+
+.sw-card__title a:hover { color: var(--c-accent); }
+
+.sw-card__desc {
+  color: var(--c-dim);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin: 0 0 0.55rem;
+  max-width: 64ch;
+}
+
+.sw-card__meta {
+  font-family: var(--c-sans);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--c-accent);
+  margin: 0;
+}
+
+.sw-card__sep {
+  margin: 0 0.4rem;
+  color: var(--c-border-hi);
+}
+
+.sw-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.pub-pill.sw-card__primary {
+  border-color: var(--c-accent-line);
+  background: var(--c-accent-soft);
+  color: var(--c-accent) !important;
+  font-weight: 600;
+}
+
+.pub-pill.sw-card__primary:hover {
+  border-color: var(--c-accent);
+  background: var(--c-accent);
+  color: #ffffff !important;
+}
+
 /* Featured interactive callout card */
 .callout-card {
   display: flex;
@@ -1247,6 +1332,7 @@ hr { border-color: var(--c-border); }
     gap: 0.2rem;
   }
 
+  .sw-card,
   .callout-card {
     flex-direction: column;
     align-items: flex-start;

@@ -1,0 +1,24 @@
+<div class="software-list">
+  {% for sw in include.items %}
+  <article class="sw-card">
+    <div class="sw-card__main">
+      <h3 class="sw-card__title">
+        {% if sw.docs_url %}<a href="{{ sw.docs_url }}" target="_blank" rel="noopener">{{ sw.name }}</a>{% elsif sw.repo_url %}<a href="{{ sw.repo_url }}" target="_blank" rel="noopener">{{ sw.name }}</a>{% else %}{{ sw.name }}{% endif %}{% if sw.status %}<span class="badge badge--accent">{{ sw.status }}</span>{% endif %}
+      </h3>
+      {% if sw.summary %}<p class="sw-card__desc">{{ sw.summary }}</p>{% endif %}
+      {% if sw.tags %}
+      <p class="sw-card__meta">
+        {% for tag in sw.tags %}<span class="sw-card__tag">{{ tag }}</span>{% unless forloop.last %}<span class="sw-card__sep" aria-hidden="true">&middot;</span>{% endunless %}{% endfor %}
+      </p>
+      {% endif %}
+    </div>
+    {% if sw.docs_url or sw.repo_url or sw.paper_url %}
+    <div class="sw-card__actions">
+      {% if sw.docs_url %}<a class="pub-pill sw-card__primary" href="{{ sw.docs_url }}" target="_blank" rel="noopener">Documentation &rarr;</a>{% endif %}
+      {% if sw.repo_url %}<a class="pub-pill" href="{{ sw.repo_url }}" target="_blank" rel="noopener"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>{% endif %}
+      {% if sw.paper_url %}<a class="pub-pill" href="{{ sw.paper_url }}" target="_blank" rel="noopener">{{ sw.paper_label | default: "Paper" }}</a>{% endif %}
+    </div>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>

@@ -83,6 +83,17 @@ layout: default
       </div>
     </section>
 
+    <!-- ===================== CODE AND SOFTWARE ====================== -->
+    {% if site.data.software %}
+    <section class="home-section" id="software">
+      <div class="home-section__head">
+        <h2 class="home-section__title">Code and Software</h2>
+        <a class="home-section__link" href="{{ base_path }}/software/">All software &rarr;</a>
+      </div>
+      {% include software-list.html items=site.data.software %}
+    </section>
+    {% endif %}
+
     <!-- ==================== FEATURED INTERACTIVE ==================== -->
     {% if page.featured_callout %}
     <section class="home-section" id="interactive">
